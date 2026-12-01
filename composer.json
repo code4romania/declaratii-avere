@@ -14,7 +14,7 @@
         "archtechx/laravel-seo": "^0.10.3",
         "awcodes/filament-quick-create": "^3.6",
         "awcodes/filament-table-repeater": "^3.1",
-        "blade-ui-kit/blade-icons": "^1.8",
+        "blade-ui-kit/blade-icons": "^1.11",
         "cknow/laravel-money": "^8.4",
         "datlechin/filament-menu-builder": "^0.7.0",
         "filament/filament": "^3.3",
